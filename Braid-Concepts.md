@@ -35,3 +35,9 @@ Allows you to add a date to entries and then allow them to be sorted by them. Yo
 #### Image?
 
 This is only a thought at the moment, I've been trying my hardest to not need having to host images and files. Really all braid is, is store references and then puts data together and makes it available all from one unified api.
+
+### How Modifiers Work
+
+Modifiers work by giving you the ability to modify the entries that are taken from a thread. The relationship between a thread and a modifier is a many to many relationship. A user makes a new modifier and then they are able to apply it to multiple threads if they want to. However the idea of a modifier is that modifiers can be stacked onto a thread. Resulting in this many to many relationship.
+
+When a thread is created and pulled into the database. It will only know one thing, this is that it has come from the service specified. When we add a modifier it knows that it will check to see if all of the entries have that modifier set on it. If not it will add a blank version of that modifier to the data in the database. From that point the system also knows that any new entries that are pulled down into the database on the next poll check should have a modifier applied. These modifier properties with then be added automatically on every new pull from the source from that point onwards.
