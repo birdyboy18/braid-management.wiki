@@ -18,7 +18,7 @@ A Modifier is the part of the system that allows you to apply custom data to the
 
 ### Modifier Types
 
-Like mentioned, modifiers can be placed into types, the idea of these types is a common way of referring to them. The types are as followed, hopefully the name of the modifier types will be fairly self-explanatory.
+Like mentioned, modifiers can be placed into types, the idea of these types is a common way of referring to them. The types will be as followed. I'm hoping the name of the modifier types will be fairly self-explanatory.
 
 #### Collection
 
@@ -34,4 +34,4 @@ Allows you to add a date to entries and then allow them to be sorted by them. Yo
 
 #### Image?
 
-This is only a thought at the moment, I've been trying my hardest to need to hosting images and really all braid is a smart reference that puts data together and makes it available all from one unified api at the end points and query parameters added.
+This is only a thought at the moment, I've been trying my hardest to not need having to host images and files. Really all braid is, is store references and then puts data together and makes it available all from one unified api.
